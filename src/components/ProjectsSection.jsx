@@ -4,10 +4,10 @@ import { ArrowBigRight, ExternalLink, Github } from "lucide-react";
 const projects = [
     {
         id: 1,
-        tittle: "Todo List",
-        description: "Help to manage task that you set to do daily",
-        image: "/projects/todo.png",
-        tags: ["Python","Django","HTML/CSS"],
+        tittle: "NTK MarketPlace",
+        description: "CRM for local automotive sales inspired by Ntokozo cars",
+        image: "/projects/ntk.png",
+        tags: ["Firebase","React","NestJS"],
         demoUrl: "#",
         githubUrl: "#",
     },
@@ -80,7 +80,7 @@ export const ProjectSection = () => {
                 </div>
 
                 <div className="text-center mt-12">
-                    <a className="cosmic-button w-fit flex items-center mx-auto gap-2" target="_blank" href="https://github/Tkocodingbot">
+                    <a className="cosmic-button w-fit flex items-center mx-auto gap-2" target="_blank" href="https://github.com/NtobekoMthembu">
                         Check My Github <ArrowBigRight size={16} />
                     </a>
                 </div>

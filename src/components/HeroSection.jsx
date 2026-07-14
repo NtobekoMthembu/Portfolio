@@ -27,8 +27,8 @@ export const HeroSection = () => {
             </h1>
 
             <p className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto lg:mx-0 opacity-0 animate-fade-in-delay-3">
-              I am an aspiring software developer with an Advanced Diploma in
-              ICT Applications Development. I'm passionate about building
+              I am an aspiring software developer with an Bachelor of Information and Communication Technology Honours.
+              I'm passionate about building
               impactful digital solutions and have a growing interest in Data
               Analysis and Cloud Computing. I'm eager to join a
               forward-thinking team where I can contribute, learn, and grow.
