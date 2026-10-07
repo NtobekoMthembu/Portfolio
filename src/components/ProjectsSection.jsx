@@ -36,7 +36,7 @@ const projects = [
         image: "/projects/V.png",
         tags: ["NestJS","React","Firebase"],
         demoUrl: "#",
-        githubUrl: "https://github.com/NtobekoMthembu/AutoRepair",
+        githubUrl: "https://github.com/NtobekoMthembu/Varsity-Genie-Club-Frontend",
     },
 ];
 
