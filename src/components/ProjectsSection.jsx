@@ -8,7 +8,7 @@ const projects = [
         description: "CRM for local automotive sales inspired by Ntokozo cars",
         image: "/projects/ntk.png",
         tags: ["Firebase","React","NestJS"],
-        demoUrl: "#",
+        demoUrl: "https://vercel.com/api-guru/ntk-frontend",
         githubUrl: "#",
     },
     {
@@ -18,7 +18,7 @@ const projects = [
         image: "/projects/emb.png",
         tags: ["Python","Django","HTML/CSS"],
         demoUrl: "#",
-        githubUrl: "#",
+        githubUrl: "https://github.com/NtobekoMthembu/Embizweni",
     },
     {
         id: 3,
@@ -27,7 +27,16 @@ const projects = [
         image: "/projects/Auto.png",
         tags: ["Django","HTML/CSS", "Javascripts"],
         demoUrl: "#",
-        githubUrl: "#",
+        githubUrl: "https://github.com/NtobekoMthembu/AutoRepair",
+    },
+    {
+        id: 4,
+        tittle: "VarsityGienie Club Hub",
+        description: "Community of collaborations for graduate to gain experience and exposure real world projects",
+        image: "/projects/V.png",
+        tags: ["NestJS","React","Firebase"],
+        demoUrl: "#",
+        githubUrl: "https://github.com/NtobekoMthembu/AutoRepair",
     },
 ];
 
