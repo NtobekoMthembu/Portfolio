@@ -27,7 +27,7 @@ const projects = [
         image: "/projects/nn.png",
         tags: ["NestJS","React","Firebase"],
         demoUrl: "#",
-        githubUrl: "https://github.com/NtobekoMthembu/Varsity-Genie-Club-Frontend",
+        githubUrl: "https://github.com/NtobekoMthembu/API_Test_Nest.js",
     },
     {
         id: 4,
