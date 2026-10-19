@@ -8,8 +8,8 @@ const projects = [
         description: "CRM for local automotive sales inspired by Ntokozo cars",
         image: "/projects/ntk.png",
         tags: ["Firebase","React","NestJS"],
-        demoUrl: "https://vercel.com/api-guru/ntk-frontend",
-        githubUrl: "#",
+        demoUrl: "https://ntk-frontend.vercel.app",
+        githubUrl: "https://github.com/NtobekoMthembu/Ntk_frontend",
     },
     {
         id: 2,
