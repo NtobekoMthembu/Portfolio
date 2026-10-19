@@ -13,6 +13,24 @@ const projects = [
     },
     {
         id: 2,
+        tittle: "VarsityGienie Club Hub",
+        description: "Community of collaborations for graduate to gain experience and exposure real world projects",
+        image: "/projects/V.png",
+        tags: ["NestJS","React","Firebase"],
+        demoUrl: "#",
+        githubUrl: "https://github.com/NtobekoMthembu/Varsity-Genie-Club-Frontend",
+    },
+    {
+        id: 3,
+        tittle: "Nova Nest: Session Tracker",
+        description: " A real-time web application to monitor user login activity, logout events, and session history, integrating frontend and backend services",
+        image: "/projects/nn.png",
+        tags: ["NestJS","React","Firebase"],
+        demoUrl: "#",
+        githubUrl: "https://github.com/NtobekoMthembu/Varsity-Genie-Club-Frontend",
+    },
+    {
+        id: 4,
         tittle: "School Management",
         description: "Assist with managing school admision for new students and track progress",
         image: "/projects/emb.png",
@@ -21,7 +39,7 @@ const projects = [
         githubUrl: "https://github.com/NtobekoMthembu/Embizweni",
     },
     {
-        id: 3,
+        id: 5,
         tittle: "Auto Repairs",
         description: "Allow clients to be able to book service slots without making a phone call ",
         image: "/projects/Auto.png",
@@ -29,15 +47,7 @@ const projects = [
         demoUrl: "#",
         githubUrl: "https://github.com/NtobekoMthembu/AutoRepair",
     },
-    {
-        id: 4,
-        tittle: "VarsityGienie Club Hub",
-        description: "Community of collaborations for graduate to gain experience and exposure real world projects",
-        image: "/projects/V.png",
-        tags: ["NestJS","React","Firebase"],
-        demoUrl: "#",
-        githubUrl: "https://github.com/NtobekoMthembu/Varsity-Genie-Club-Frontend",
-    },
+    
 ];
 
 
